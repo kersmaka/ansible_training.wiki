@@ -26,5 +26,21 @@ Defining each file the role uses to provision:
 /home/mgearha1/ansible/kvmlab/roles/kvm_provision/defaults/main.yml
 ```
 
-**defaults/main.yml:** Very low precedence values for variables provided by the role. A role’s own defaults will take priority over other role’s defaults, but any/all other variable sources will override this.
+**defaults/main.yml:** very low precedence values for variables provided by the role. A role’s own defaults will take priority over other role’s defaults, but any/all other variable sources will override this.
 
+```
+root@ansibleparent:/home/mgearha1/ansible/kvmlab/roles/kvm_provision/defaults# cat main.yml
+---
+#defaults file for kvm_provision
+base_image_name: Fedora-Cloud-Base-Generic.x86_64-40-1.14.qcow2
+base_image_url: https://download.fedoraproject.org/pub/fedora/linux/releases/40/Cloud/x86_64/images/{{ base_image_name }}
+base_image_sha: ac58f3c35b73272d5986fa6d3bc44fd246b45df4c334e99a07b3bbd00684adee
+libvirt_pool_dir: "/var/lib/libvirt/images"
+vm_name: f40-dev
+vm_vcpus: 2
+vm_ram_mb: 2048
+vm_net: default
+vm_root_pass: test123
+cleanup_tmp: no
+ssh_key: /root/.ssh/id_rsa.pub
+```
