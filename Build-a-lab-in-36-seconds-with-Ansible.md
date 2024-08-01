@@ -26,11 +26,12 @@ Files used by in the kvm_provision role:
 - tasks/main.yml
 - templates/vm-template.xml.j2
 
+> **defaults/main.yml:** very low precedence values for variables provided by the role. A role’s own defaults will take priority over other role’s defaults, but any/all other variable sources will override this.
+
 ```
 /home/mgearha1/ansible/kvmlab/roles/kvm_provision/defaults/main.yml
 ```
-
-  > **defaults/main.yml:** very low precedence values for variables provided by the role. A role’s own defaults will take priority over other role’s defaults, but any/all other variable sources will override this.
+**Example:**
 
 ```
 root@ansibleparent:/home/mgearha1/ansible/kvmlab/roles/kvm_provision/defaults# cat main.yml
