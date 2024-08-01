@@ -20,7 +20,11 @@ Location of playbook that provisions a VM using the "kvm_provision" role located
 
 _**Note:** Roles let you automatically load related vars, files, tasks, handlers, and other Ansible artifacts based on a known file structure. After you group your content into roles, you can easily reuse them and share them with other users._
 
-- Defining each file the role uses to provision:
+Files used by in the kvm_provision role:
+
+- defaults/main.yml
+- tasks/main.yml
+- templates/vm-template.xml.j2
 
 ```
 /home/mgearha1/ansible/kvmlab/roles/kvm_provision/defaults/main.yml
