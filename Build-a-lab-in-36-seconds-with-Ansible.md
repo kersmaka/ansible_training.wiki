@@ -18,4 +18,4 @@ Location of playbook that provisions a VM using the "kvm_provision" role located
 /home/mgearha1/ansible/kvmlab/kvm_provision.yaml
 ```
 
-_Note: Roles let you automatically load related vars, files, tasks, handlers, and other Ansible artifacts based on a known file structure. After you group your content into roles, you can easily reuse them and share them with other users._
+_**Note:** Roles let you automatically load related vars, files, tasks, handlers, and other Ansible artifacts based on a known file structure. After you group your content into roles, you can easily reuse them and share them with other users._
