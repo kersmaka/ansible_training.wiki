@@ -23,8 +23,8 @@ _**Note:** Roles let you automatically load related vars, files, tasks, handlers
 Defining each file the role uses to provision:
 
 ```
-/home/mgearha1/ansible/kvmlab/roles/kvm_provision/defaults
+/home/mgearha1/ansible/kvmlab/roles/kvm_provision/defaults/main.yml
 ```
 
-`Very low precedence values for variables provided by the role. A role’s own defaults will take priority over other role’s defaults, but any/all other variable sources will override this.`
+**defaults/main.yml:** Very low precedence values for variables provided by the role. A role’s own defaults will take priority over other role’s defaults, but any/all other variable sources will override this.
 
